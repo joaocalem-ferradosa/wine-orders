@@ -52,7 +52,7 @@ window.WINES = [
     year: '2019',
     img: 'assets/wines/ferradosa-tinto.png',
     price: 22.95,
-    stock: true,
+    stock: false,
   },
 ];
 

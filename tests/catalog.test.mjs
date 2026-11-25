@@ -14,8 +14,8 @@ test('catalog per-bottle prices match the price list', () => {
   assert.deepEqual(Array.from(w.WINES, (x) => x.price), [4.45, 4.45, 10.45, 15.95, 17.95, 22.95]);
 });
 
-test('every wine is in stock', () => {
-  assert.ok(w.WINES.every((x) => x.stock === true));
+test('only the Ferradosa Tinto is out of stock', () => {
+  assert.deepEqual(Array.from(w.WINES.filter((x) => !x.stock), (x) => x.id), ['tinto']);
 });
 
 test('every wine has PT and EN varietal copy', () => {
